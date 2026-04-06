@@ -447,8 +447,12 @@ li{
     margin-right:  1rem;
     padding-right: 1rem;
     position: relative;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
+.my-skills .skill:hover{
+    transform: translateY(-8px) scale(1.02);
+}
 
 .my-skills .skill:last-of-type{
     padding-bottom: 0;
@@ -510,6 +514,16 @@ color:#c26700;
     flex: .9;
 }
 
+.portfolio-img img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border-radius: 1rem;
+}
+
+.portfolio-img img:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+
 .portfolio-description{
     flex: 1;
     font-size: 4rem;
@@ -535,10 +549,12 @@ color:#c26700;
     font-size: 1.5rem;
     text-transform: uppercase;
     color: #2e89ff;
+    transition: transform 0.3s ease, color 0.3s ease;
 }
 
 .portfolio-description .cta:hover{
     color: #0059ff;
+    transform: translateX(10px);
 }
 
 
@@ -555,6 +571,12 @@ color:#c26700;
     border-radius: 1rem;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
     width: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-item video:hover, .ui-ux-item img:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
 }
 .ui-ux-divider {
     border: none;
