@@ -544,6 +544,25 @@ color:#c26700;
 
 /*End services*/
 
+/*Start ui-ux*/
+.videos-grid, .ui-ux-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    grid-gap: 3rem;
+    margin-top: 5rem;
+}
+.video-item video, .ui-ux-item img {
+    border-radius: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    width: 100%;
+}
+.ui-ux-divider {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin: 6rem 0;
+}
+/*End ui-ux*/
+
 /*Start timeline*/
 .timeline ul{
     border-left: 4px solid #ffe838;
